@@ -8,10 +8,10 @@
 
 ## Analyse
 
-* [Cahier des charges](analyse/cahier-des-charges)
+* [Cahier des charges](Cahier-des-charges)
 
 ## Conception
 
-* [Maquettes / BD](conception/maquettes)
+* [Maquettes / BD](Maquettes)
 
 ## Délivrables
