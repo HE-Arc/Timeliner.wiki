@@ -13,4 +13,3 @@
 ## Conception
 
 * [Maquettes / BD](Maquettes)
-* [Table de routage](Table-de-routage)
