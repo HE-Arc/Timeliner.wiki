@@ -13,5 +13,4 @@
 ## Conception
 
 * [Maquettes / BD](Maquettes)
-
-## Délivrables
+* [Table de routage](Table-de-routage)
