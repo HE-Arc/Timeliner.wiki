@@ -14,6 +14,6 @@
 
 * [Maquettes / BD](Maquettes)
 
-## Rendu
+## Délivrables
 
 * [Présentation](https://github.com/user-attachments/files/18195994/Timeliner.pptx)
